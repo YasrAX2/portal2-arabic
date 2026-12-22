@@ -1,0 +1,97 @@
+{
+  "total_entries": 10257,
+  "skipped_empty": 11,
+  "unique_en_strings": 7068,
+  "by_kind_total": {
+    "ui": 6871,
+    "caption": 267,
+    "subtitle": 3119
+  },
+  "by_kind_unique": {
+    "ui": 3945,
+    "caption": 200,
+    "subtitle": 2925
+  },
+  "per_file": {
+    "platform\\resource\\platform_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "ui",
+      "count": 11
+    },
+    "platform\\resource\\vgui_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "ui",
+      "count": 184
+    },
+    "portal2\\resource\\basemodui_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "ui",
+      "count": 1773
+    },
+    "portal2\\resource\\chat_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "ui",
+      "count": 9
+    },
+    "portal2\\resource\\closecaption_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "caption",
+      "count": 267
+    },
+    "portal2\\resource\\gameui_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "ui",
+      "count": 754
+    },
+    "portal2\\resource\\mp3player_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "ui",
+      "count": 21
+    },
+    "portal2\\resource\\portal2_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "ui",
+      "count": 599
+    },
+    "portal2\\resource\\subtitles_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "subtitle",
+      "count": 2750
+    },
+    "portal2\\resource\\valve_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "ui",
+      "count": 460
+    },
+    "portal2_dlc1\\resource\\subtitles_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "subtitle",
+      "count": 207
+    },
+    "portal2_dlc2\\resource\\basemodui_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "ui",
+      "count": 2226
+    },
+    "portal2_dlc2\\resource\\portal2_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "ui",
+      "count": 555
+    },
+    "portal2_dlc2\\resource\\portal2dlc2_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "subtitle",
+      "count": 81
+    },
+    "portal2_dlc2\\resource\\subtitles_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "subtitle",
+      "count": 81
+    },
+    "update\\resource\\basemodui_tu_english.txt": {
+      "encoding": "utf-16-le-bom",
+      "kind": "ui",
+      "count": 279
+    }
+  }
+}

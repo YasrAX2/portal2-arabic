@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>تعريب بورتال 2 — Portal 2 Arabic Localization</title>
+<style>
+  :root {
+    --bg: #0b0f14;
+    --panel: #121922;
+    --line: rgba(255,255,255,0.09);
+    --text: #eef3f8;
+    --muted: #9eb0c4;
+    --blue: #1dacd6;
+    --orange: #ff9b00;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background: radial-gradient(circle at 85% 10%, rgba(29,172,214,0.14), transparent 38%),
+                radial-gradient(circle at 12% 88%, rgba(255,155,0,0.12), transparent 36%),
+                var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 48px 20px 72px; }
+  header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px;
+    padding-bottom: 28px; border-bottom: 1px solid var(--line);
+  }
+  .badge {
+    display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 13px;
+    background: rgba(29,172,214,0.15); color: var(--blue); border: 1px solid rgba(29,172,214,0.35);
+    margin-bottom: 10px;
+  }
+  h1 { margin: 0; font-size: clamp(28px, 4.5vw, 44px); letter-spacing: -0.02em; }
+  h1 span { color: var(--orange); }
+  .sub { margin: 10px 0 0; color: var(--muted); max-width: 620px; }
+  .cta {
+    display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+    background: var(--blue); color: #051018; font-weight: 700; padding: 13px 22px;
+    border-radius: 10px; transition: transform .15s ease, opacity .15s ease;
+  }
+  .cta:hover { transform: translateY(-1px); opacity: 0.92; }
+  .stats {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px; margin: 28px 0 40px;
+  }
+  .stat {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px;
+  }
+  .stat .num { font-size: 28px; font-weight: 800; color: var(--text); }
+  .stat .lbl { font-size: 13px; color: var(--muted); margin-top: 2px; }
+  h2 { margin: 40px 0 16px; font-size: 24px; display: flex; align-items: center; gap: 10px; }
+  h2::before { content: ""; width: 6px; height: 22px; border-radius: 3px; background: var(--orange); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 18px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+  }
+  .card img { width: 100%; display: block; border-bottom: 1px solid var(--line); background: #090d12; }
+  .card .cap { padding: 14px 16px; font-size: 14px; color: var(--muted); }
+  .card .cap strong { color: var(--text); display: block; margin-bottom: 4px; }
+  .tag-before { color: #ff7b72; font-weight: 700; }
+  .tag-after { color: #3fb950; font-weight: 700; }
+  .wide-card { margin-top: 18px; }
+  .steps {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px;
+  }
+  .step {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px;
+  }
+  .step .n { color: var(--blue); font-weight: 800; font-size: 14px; margin-bottom: 6px; }
+  ul.fixes {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: 20px 36px 20px 20px; margin: 0; color: var(--muted);
+  }
+  ul.fixes li { margin-bottom: 8px; }
+  ul.fixes strong { color: var(--text); }
+  footer {
+    margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+  }
+  footer a { color: var(--blue); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="badge">Portal 2 • AppID 620 • Windows • Standalone Rust EXE</div>
+      <h1>تعريب <span>Portal 2</span> الكامل</h1>
+      <p class="sub">
+        ترجمة عربية كاملة للقوائم والإعدادات والترجمة النصية (القصة + Co-op DLC1 + صانع الألغاز DLC2)
+        مع خطوط Valve <strong>VFONT1</strong> مدمجة، ومثبّت <strong>Rust EXE</strong> مستقل بنقرة واحدة يحفظ ملفات اللعبة الأصلية والحفظ.
+      </p>
+    </div>
+    <a class="cta" href="https://github.com/YasrAX2/portal2-arabic/releases/latest">تحميل المثبّت (Rust EXE) ←</a>
+  </header>
+
+  <section class="stats">
+    <div class="stat"><div class="num">10,257</div><div class="lbl">سلسلة نصية معربة (100%)</div></div>
+    <div class="stat"><div class="num">0</div><div class="lbl">حروف ناقصة أو متغيرات مكسورة</div></div>
+    <div class="stat"><div class="num">VFONT1</div><div class="lbl">Tajawal + Liberation Sans OFL</div></div>
+    <div class="stat"><div class="num">Rust</div><div class="lbl">مثبّت مستقل + إزالة واسترجاع SHA-256</div></div>
+  </section>
+
+  <h2>قبل وبعد — لقطات من اللعبة وإثبات الإصلاح</h2>
+  <div class="card wide-card">
+    <img src="screenshots/after_wrap_proof.png" alt="بعد الإصلاح — معاينة من ملف subtitles_english.dat المترجم" />
+    <div class="cap">
+      <strong class="tag-after">✓ بعد الإصلاح (معاينة من ملف subtitles_english.dat المجمّع فعلياً)</strong>
+      ترتيب الأسطر من الأعلى للأسفل عبر <code>&lt;cr&gt;</code>، إزالة التشكيل المتداخل، إضافة ظل خفيف (dropshadow)، ومسافات مريحة داخل الصندوق.
+    </div>
+  </div>
+
+  <div class="grid" style="margin-top: 18px;">
+    <div class="card">
+      <img src="screenshots/before_01_glados_wrap.jpg" alt="قبل الإصلاح — جلادوس التفاف معكوس" />
+      <div class="cap">
+        <strong class="tag-before">قبل الإصلاح (داخل اللعبة):</strong>
+        الالتفاف المعكوس (نهاية الجملة في الأعلى وبدايتها في الأسفل) + تداخل علامات التشكيل.
+      </div>
+    </div>
+    <div class="card">
+      <img src="screenshots/before_04_wheatley_wrap.jpg" alt="قبل الإصلاح — ويتلي التفاف معكوس" />
+      <div class="cap">
+        <strong class="tag-before">قبل الإصلاح (داخل اللعبة):</strong>
+        اسم المتحدث <code>ويتلي:</code> كان ينزل للسطر الثاني بسبب التفاف Source LTR.
+      </div>
+    </div>
+    <div class="card">
+      <img src="screenshots/before_02_glados_contrast.jpg" alt="قبل الإصلاح — تباين منخفض" />
+      <div class="cap">
+        <strong class="tag-before">قبل الإصلاح (داخل اللعبة):</strong>
+        نص قريب من حافة الصندوق بدون ظل كافٍ فوق الخلفيات الساطعة.
+      </div>
+    </div>
+    <div class="card">
+      <img src="screenshots/font_proof.png" alt="فحص خط Tajawal المدمج" />
+      <div class="cap">
+        <strong>فحص خط P2Arabic (Tajawal + Liberation Sans):</strong>
+        تغطية كاملة للهمزات ولام ألف والحروف المتصلة والمنفصلة (<code>Presentation Forms-B</code>) والأرقام والنسب.
+      </div>
+    </div>
+  </div>
+
+  <h2>أبرز الإصلاحات الهندسية</h2>
+  <ul class="fixes">
+    <li><strong>التفاف الأسطر من الأعلى للأسفل:</strong> تقسيم مسبق بناءً على العرض الفعلي بالبكسل عبر FreeType وإدراج وسم <code>&lt;cr&gt;</code> داخل <code>CHudCloseCaption</code>.</li>
+    <li><strong>إزالة تداخل التشكيل:</strong> محرك <code>vguimatsurface.dll</code> لا يدعم GPOS، لذلك تمت إزالة التشكيل من نص العرض مع إبقاء الهمزات وملفات <code>logical_ar</code> سليمة.</li>
+    <li><strong>إصلاح قيود الخطوط:</strong> إزالة 27 قيد <code>"range"</code> لاتيني في <code>basemodui_scheme.res</code> و<code>clientscheme.res</code> لمنع حجب العربية في قوائم Co-op والتعليقات.</li>
+    <li><strong>حماية المتغيرات والوسوم:</strong> الحفاظ التام على <code>%server%</code> و<code>%framerate%</code> و<code>%s1</code> ووسوم <code>&lt;clr:...&gt;</code> و<code>&lt;sfx&gt;</code> وإصلاح السطر المكسور <code>PORTAL2_PuzzleEditor_Hint_Puzzlecraft_31</code>.</li>
+    <li><strong>تباين أوضح:</strong> تفعيل <code>"dropshadow" "1"</code> لجميع أنماط <code>CloseCaption_*</code>.</li>
+  </ul>
+
+  <h2>طريقة التثبيت</h2>
+  <div class="steps">
+    <div class="step"><div class="n">01</div>أغلق لعبة <strong>Portal 2</strong> تماماً.</div>
+    <div class="step"><div class="n">02</div>شغّل <strong>Portal2-Arabic-Installer.exe</strong> واختر رقم <strong>1</strong> للتثبيت.</div>
+    <div class="step"><div class="n">03</div>شغّل اللعبة من Steam وفعّل <strong>Subtitles</strong> من إعدادات الصوت.</div>
+    <div class="step"><div class="n">04</div>للاسترجاع الأصلي بأي وقت، شغّل المثبّت واختر رقم <strong>3</strong>.</div>
+  </div>
+
+  <footer>
+    <div>مبني بإطار <strong>Smart Arabic Game Localization V5</strong> — <a href="https://bio.site/V7dt1" target="_blank">V7dt1 / axxx503</a> (استخدام غير تجاري).</div>
+    <div>الخطوط برخصة <a href="https://github.com/YasrAX2/portal2-arabic/blob/main/OFL.txt">SIL OFL 1.1</a> • تعريب هاوٍ مجاني غير رسمي وغير تابع لشركة Valve Corporation. جميع الحقوق والعلامات التجارية محفوظة لأصحابها.</div>
+  </footer>
+</div>
+</body>
+</html>
