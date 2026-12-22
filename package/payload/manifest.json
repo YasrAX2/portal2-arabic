@@ -1,0 +1,251 @@
+{
+  "game": "Portal 2",
+  "app_id": 620,
+  "patch_version": "2.0.0.1",
+  "language_slot": "english",
+  "credits": "Smart Arabic Game Localization Framework V5 (V7dt1 / axxx503) + Tajawal & Liberation Sans (SIL OFL 1.1)",
+  "original_hashes": {
+    "portal2\\resource\\portal2_english.txt": {
+      "sha256": "E2240FE5B9ADF43C4A385FEB9E81FCB44B4F7AE9E01C59C429D1614D895350CE",
+      "size": 72608
+    },
+    "portal2\\resource\\basemodui_english.txt": {
+      "sha256": "99D0833D89693BE05BCF9F2D06FBA381F03AEBAF9751628CB5364E7F9D705339",
+      "size": 270156
+    },
+    "portal2\\resource\\closecaption_english.txt": {
+      "sha256": "6BE835F7FCB57D792FA7638C028AEA2F89617F7DB83FBB27B6CC8951E818C5C2",
+      "size": 35006
+    },
+    "portal2\\resource\\closecaption_english.dat": {
+      "sha256": "B896850AC53791FAF728CE8CA1A7BDFE0006BC7F1201F55C9ED9957EB17BF34B",
+      "size": 28160
+    },
+    "portal2\\resource\\subtitles_english.txt": {
+      "sha256": "D807041D1C54062E78B5B4926AE12C7B9DE6E1D27C389BA758C90436152E9E04",
+      "size": 837704
+    },
+    "portal2\\resource\\subtitles_english.dat": {
+      "sha256": "2CC327582E912E6D4EA57B75F0ECAE66A9638506E924528C1A8E84CEA26ADD71",
+      "size": 696832
+    },
+    "portal2\\resource\\gameui_english.txt": {
+      "sha256": "07051CD01171F815757BB369A0EE66DEC2304EB24948CF84E8334976409BD2A6",
+      "size": 81158
+    },
+    "portal2\\resource\\valve_english.txt": {
+      "sha256": "8D6FD55D8493D4046FA3DEEA07FE817198BCE871704DFA52E666046080E909D4",
+      "size": 48492
+    },
+    "portal2\\resource\\chat_english.txt": {
+      "sha256": "81E06DC6D1B7CB5A20C2A2FD17BF1E3300D94FB91DA2857F100FE420D1A2347A",
+      "size": 730
+    },
+    "portal2\\resource\\mp3player_english.txt": {
+      "sha256": "3B7261FE51CB131B8FB297F51A975D0F4A0F9F6778ABC849EFF45C47EF2F95AD",
+      "size": 1292
+    },
+    "portal2\\resource\\cheaptitles\\credits_song_captions.txt": {
+      "sha256": "D058481CC3C80F2F95A478CD16146E36781ADB792A5FBE9F144D10A4D5FFD831",
+      "size": 1442
+    },
+    "portal2\\resource\\cheaptitles\\sp_a1_intro1_b1_captions.txt": {
+      "sha256": "1DE3325A0BC9F3DDBF95C18BD6D919B20DB3234BEFEAFAC8C86552B1AE5A1DE3",
+      "size": 1181
+    },
+    "portal2\\resource\\cheaptitles\\sp_a4_finale4_b1_captions.txt": {
+      "sha256": "6209F8FB404A982D90B5E0D81B98D29F1B026BF4166C979119AA0A0FC0B93EC2",
+      "size": 1137
+    },
+    "portal2\\resource\\cheaptitles\\sp_a4_finale4_b2_captions.txt": {
+      "sha256": "5BECE04E55230A2383453A797A4FCE9FC5596025897C6B243246918B19341FF1",
+      "size": 678
+    },
+    "portal2_dlc1\\resource\\subtitles_english.txt": {
+      "sha256": "FD87DC1F44C267B8B2A92D374D8C653944EE4FCE21AA18D8CCB92538FAA4FCDF",
+      "size": 58068
+    },
+    "portal2_dlc1\\resource\\subtitles_english.dat": {
+      "sha256": "57C5ACE9808702F31895C039E9A8D5E77355281036757D8759D3CD99618E879A",
+      "size": 43520
+    },
+    "portal2_dlc2\\resource\\basemodui_english.txt": {
+      "sha256": "8DB5A8333445689287FDCA173B865490D7E228F480CB4ADBEB87FE0028145C6F",
+      "size": 348312
+    },
+    "portal2_dlc2\\resource\\portal2_english.txt": {
+      "sha256": "8DDE866AB4A3806F88AA8A81C29D249CE10464215E975A05260E7CEF6575988C",
+      "size": 66818
+    },
+    "portal2_dlc2\\resource\\portal2dlc2_english.txt": {
+      "sha256": "ABD2D2093EBFE9F81D0F1CB7256535017C8F3C126EF9C7AF65AFBDE9870628ED",
+      "size": 67212
+    },
+    "portal2_dlc2\\resource\\portal2dlc2_english.dat": {
+      "sha256": "B04D53D4C5CEA4B8C18F32A7C1AA883931B4A155CF1E69B694391B671D14E85C",
+      "size": 66560
+    },
+    "portal2_dlc2\\resource\\subtitles_english.txt": {
+      "sha256": "D597DC1B04D50F01C061405E61339761E4093C1363CB06AA8AAC6232089E8585",
+      "size": 66778
+    },
+    "portal2_dlc2\\resource\\subtitles_english.dat": {
+      "sha256": "9A6B7E341EB61B1CECCEB1897409ECCAE0849992E793DC537BBE2FF2D2CA468F",
+      "size": 66560
+    },
+    "update\\resource\\basemodui_tu_english.txt": {
+      "sha256": "82A7E625AF4E6744069142AFC16C75DE6D65C3E32A583896F60F1A098168340E",
+      "size": 33358
+    },
+    "platform\\resource\\vgui_english.txt": {
+      "sha256": "8D738DD629603A540762102E291FE0DACE08F4F9C6999F9188B24D5F8814C503",
+      "size": 17758
+    },
+    "platform\\resource\\platform_english.txt": {
+      "sha256": "55FB8F090EDA25120AADBC81E0200667BAF0068776925781AC83A873C46461C1",
+      "size": 718
+    }
+  },
+  "payload_files": [
+    {
+      "rel": "platform\\resource\\platform_english.txt",
+      "sha256": "1CF7CAAFF137C6FB2F7B86E10AEB5BE7B02AEBF6AFB478103CD32CA21C41EF30",
+      "size": 702
+    },
+    {
+      "rel": "platform\\resource\\vgui_english.txt",
+      "sha256": "071F62FD1A7263097C5573E5F105E8A53D113DD07DE98E1DEF3DFE07C73265B0",
+      "size": 17850
+    },
+    {
+      "rel": "portal2\\resource\\P2Arabic-Bold.vfont",
+      "sha256": "F60620329EFAD5C6E11849F352544613D4600EEB8A43018568805BF6BF5F4185",
+      "size": 436238
+    },
+    {
+      "rel": "portal2\\resource\\P2Arabic-Regular.vfont",
+      "sha256": "C001E13319CB818BE6140B22BF0C9A9C106F21FCAAD863002FA17FD112EA9308",
+      "size": 431334
+    },
+    {
+      "rel": "portal2\\resource\\basemodui_english.txt",
+      "sha256": "0C642F847D55F048A02E7CF1150634CFD56ED002E39A1AEBAC6BEA9C8B153B85",
+      "size": 257580
+    },
+    {
+      "rel": "portal2\\resource\\chat_english.txt",
+      "sha256": "6E4D35056A2C7FF7E58E9DB6E48705A1B6E6B784F3566F2788AC470F3ED3C0AA",
+      "size": 744
+    },
+    {
+      "rel": "portal2\\resource\\closecaption_english.dat",
+      "sha256": "A6DA68535FFAAEC2B58803B5427AE84525E77196B8DA9DAAF04B88CB36B668D6",
+      "size": 19968
+    },
+    {
+      "rel": "portal2\\resource\\closecaption_english.txt",
+      "sha256": "1CC9905158C5BAB4A67A473C1868B0E12CB3941E40167062E1F65B01EB724750",
+      "size": 32712
+    },
+    {
+      "rel": "portal2\\resource\\gameui_english.txt",
+      "sha256": "FDC3F13D8D0462CFB72367D5A8605BBAB7CB5EC2252F37D461BFD3C1D9043560",
+      "size": 78672
+    },
+    {
+      "rel": "portal2\\resource\\mp3player_english.txt",
+      "sha256": "BF10B27BEC970016A42519531E617167FEB26C78B71397392AC2E765DF830F89",
+      "size": 1400
+    },
+    {
+      "rel": "portal2\\resource\\portal2_english.txt",
+      "sha256": "C2884C307B181F15D10D92B6B9920961B0BDB1F222AC1C498FD61721B608E7CB",
+      "size": 69360
+    },
+    {
+      "rel": "portal2\\resource\\subtitles_english.dat",
+      "sha256": "7368C0494F6D475999EB3C70EC9090063E906FC7B76FDA1E5A5C6FEDD6A9F4C3",
+      "size": 614912
+    },
+    {
+      "rel": "portal2\\resource\\subtitles_english.txt",
+      "sha256": "CC287D49420D9C35A0C09DE797144E75BA5B678694E97207E7D077582C22C266",
+      "size": 758408
+    },
+    {
+      "rel": "portal2\\resource\\valve_english.txt",
+      "sha256": "5B0C970B862F950618D7B955737BEFAACFD7FB615B22F0AE561205B702A769C6",
+      "size": 47140
+    },
+    {
+      "rel": "portal2_dlc1\\resource\\subtitles_english.dat",
+      "sha256": "A2DAC0BC14703688CAFE77DC59B229AEC3B037C717F412799911F87C680AEC74",
+      "size": 43520
+    },
+    {
+      "rel": "portal2_dlc1\\resource\\subtitles_english.txt",
+      "sha256": "6B0C3144E75ABCEC4242292D899796809DF6D355FAB8532CE8270BA9372A25BF",
+      "size": 53532
+    },
+    {
+      "rel": "portal2_dlc2\\resource\\basemodui_english.txt",
+      "sha256": "4E7C6DB5E3D3371A4CB86C2CF2886672C3491AF437B413C2629E464F935067B9",
+      "size": 331916
+    },
+    {
+      "rel": "portal2_dlc2\\resource\\portal2_english.txt",
+      "sha256": "A280467B09763C23DEC3F8C87E602BE9EFF167F6C1C122B8A229CD3FDAC57F54",
+      "size": 63770
+    },
+    {
+      "rel": "portal2_dlc2\\resource\\portal2dlc2_english.dat",
+      "sha256": "B6B489B3AD2E3FA2BC46F47625C04D2D0A11B2C395D845E967D8B4C13448A0FD",
+      "size": 58368
+    },
+    {
+      "rel": "portal2_dlc2\\resource\\portal2dlc2_english.txt",
+      "sha256": "08C2C5BFFDE77C15B914956580008DDC85E5453BD6FD4AADC17BAFF7DDD22C91",
+      "size": 60514
+    },
+    {
+      "rel": "portal2_dlc2\\resource\\subtitles_english.dat",
+      "sha256": "E5F1551BC1982CF5CA2D5E9C1397261218CEFD1BAF32BDF1F677798B1CE2267C",
+      "size": 58368
+    },
+    {
+      "rel": "portal2_dlc2\\resource\\subtitles_english.txt",
+      "sha256": "1C2DF4976D265331A64ACBABEFDF19C7A64490539E9F8411583E5717B7C312F9",
+      "size": 60268
+    },
+    {
+      "rel": "update\\resource\\P2Arabic-Bold.vfont",
+      "sha256": "F60620329EFAD5C6E11849F352544613D4600EEB8A43018568805BF6BF5F4185",
+      "size": 436238
+    },
+    {
+      "rel": "update\\resource\\P2Arabic-Regular.vfont",
+      "sha256": "C001E13319CB818BE6140B22BF0C9A9C106F21FCAAD863002FA17FD112EA9308",
+      "size": 431334
+    },
+    {
+      "rel": "update\\resource\\basemodui_scheme.res",
+      "sha256": "3D1C55B703E9098E34F7B81A53F59FC9D92D67913CB1582DD0D34AF7E4A912C6",
+      "size": 47509
+    },
+    {
+      "rel": "update\\resource\\basemodui_tu_english.txt",
+      "sha256": "EC191C04AE7C4E7EB93C4BD7D5A70C8420816DC348D4A191CB43E3D06F6D01C7",
+      "size": 32894
+    },
+    {
+      "rel": "update\\resource\\clientscheme.res",
+      "sha256": "1C6D1DD2DE612FE6053AF2D13BBC35F04888C74FA260935AB26A77187A7CACFA",
+      "size": 27917
+    },
+    {
+      "rel": "update\\resource\\sourcescheme.res",
+      "sha256": "3B3581B1A9B465E443687C3F43B9524E3568E37A39B9F36C66949B8DCAB8370B",
+      "size": 18944
+    }
+  ]
+}

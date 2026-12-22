@@ -1,0 +1,15 @@
+[package]
+name = "portal2-arabic-installer"
+version = "1.0.0"
+edition = "2021"
+description = "Standalone Arabic Localization Installer for Portal 2 (Steam AppID 620)"
+
+[[bin]]
+name = "Portal2-Arabic-Installer"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true

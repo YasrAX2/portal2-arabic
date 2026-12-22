@@ -1,0 +1,22 @@
+{
+  "total_entries": 10257,
+  "translated_entries": 10257,
+  "coverage_pct": 100.0,
+  "by_kind_total": {
+    "ui": 6871,
+    "caption": 267,
+    "subtitle": 3119
+  },
+  "by_kind_done": {
+    "ui": 6871,
+    "caption": 267,
+    "subtitle": 3119
+  },
+  "missing_count": 0,
+  "placeholder_mismatches_count": 0,
+  "display_placeholder_mismatches_count": 0,
+  "harakat_in_display_count": 0,
+  "tag_repairs": 0,
+  "sample_mismatches": [],
+  "sample_display_mismatches": []
+}

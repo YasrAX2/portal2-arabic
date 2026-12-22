@@ -1,0 +1,7 @@
+/rust_installer/target/
+/backups/
+/*.log
+*.sav
+__pycache__/
+.venv/
+_sandbox_test_game/
