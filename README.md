@@ -3,8 +3,13 @@
 **العربية** | [English](#english)
 
 <p align="center">
-  <img src="docs/screenshots/after_wrap_proof.png" alt="Portal 2 Arabic Subtitle Proof" width="720" />
+  <img src="docs/screenshots/ingame_main_menu.jpg" alt="Portal 2 Arabic Main Menu" width="49%" />
+  <img src="docs/screenshots/ingame_subtitles.jpg" alt="Portal 2 Arabic Subtitles In-Game" width="49%" />
 </p>
+
+> **وجدت مشكلة أو خطأً؟ / Found a bug?**
+> يُرجى الإبلاغ عنه عبر صفحة **[GitHub Issues](https://github.com/YasrAX2/portal2-arabic/issues/new)** مع لقطة شاشة ووصف قصير للمكان أو السطر.
+> *If you spot any bug, typo, or glitch, please open an issue on **[GitHub Issues](https://github.com/YasrAX2/portal2-arabic/issues/new)** with a screenshot and short description.*
 
 ---
 
